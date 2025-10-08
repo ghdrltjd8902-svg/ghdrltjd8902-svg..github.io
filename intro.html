@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>내 소개 페이지</title>
+
+  <style>
+    body {
+      background-color: white;
+      color: black;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      transition: background-color 0.5s, color 0.5s;
+    }
+
+    .dark {
+      background-color: #0f172a;
+      color: #e5e7eb;
+    }
+
+    h1 { font-size: 40px; }
+    button {
+      margin-top: 20px;
+      padding: 10px 16px;
+      border: none;
+      border-radius: 8px;
+      background: teal;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: darkslategray;
+    }
+  </style>
+</head>
+<body>
+  <h1>안녕하세요! 저는 만무리입니다 👋</h1>
+  <p>이제 제 페이지에 다크모드/라이트모드 전환 기능이 있어요!</p>
+
+  <!-- 다크모드 버튼 -->
+  <button id="toggleBtn">🌙 다크모드 전환</button>
+
+  <script>
+    const btn = document.getElementById("toggleBtn");
+
+    btn.addEventListener("click", () => {
+      document.body.classList.toggle("dark");
+
+      // 버튼 텍스트 바꾸기
+      if (document.body.classList.contains("dark")) {
+        btn.textContent = "☀️ 라이트모드 전환";
+      } else {
+        btn.textContent = "🌙 다크모드 전환";
+      }
+    });
+  </script>
+</body>
+</html>
